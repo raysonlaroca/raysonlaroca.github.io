@@ -1,12 +1,12 @@
 @inproceedings{kujavski2026toward,
   title = {Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach},
-  author = {L. M. {Kujavski} and R. {Laroca} and P. L. {Almeida}},
+  author = {Luan Marko {Kujavski} and Rayson {Laroca} and Paulo Lisboa {Almeida}},
   year = {2026},
   month = {Oct},
   booktitle = {IEEE International Conference on Systems, Man, and Cybernetics (SMC)},
   volume = {},
   number = {},
-  pages = {1-6},
-  doi = {},
+  pages = {318-323},
+  doi = {10.1109/SMC63593.2026.11788315},
   issn = {}
 }
