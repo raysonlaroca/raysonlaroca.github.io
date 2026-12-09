@@ -1,0 +1,10 @@
+@article{dijkinga2027continuous,
+  title = {A Continuous Geometry of Dairy Cow Body Condition: Pairwise Comparisons Versus Ordinal Scores as Supervision for Deep Vision Models},
+  author = {Fernando Jean {Dijkinga} and Lu\'{\i}s Fernando Costa {Garrido} and Ruan Rolnei {Daros} and Marcos Martinez do {Vale} and Rayson {Laroca}},
+  year = {2027},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {258},
+  pages = {112726},
+  doi = {10.1016/j.compag.2026.112726},
+  issn = {0168-1699}
+}
