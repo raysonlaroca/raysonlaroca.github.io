@@ -1,0 +1,9 @@
+@inproceedings{menotti2026integrating,
+  title = {Integrating License Plate Recognition and Vehicle Attribute Classification for Robust Vehicle Identification},
+  author = {Menotti, David and Lima, Gabriel E. and Nascimento, Valfride and Wojcik, Lucas and {Silva Jr.}, Sergio M. and Delazeri, Alexandre V. and Barrotti, Pedro and Escribano, Renan and Oliveira, Lucas F. and Oliveira, Luiz S. and {Nascimento Jr.}, Eduil and Santos, Eduardo and Kuiava, Vitor and Laroca, Rayson},
+  year = {2026},
+  booktitle = {International Conference on Systems Engineering: Data Science for Smart Ecosystems (CIISUL)},
+  pages = {1-11},
+  doi = {10.1145/3857771.3857791},
+  isbn = {9798400725920}
+}
