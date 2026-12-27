@@ -1,0 +1,13 @@
+@inproceedings{machoski2027evaluating,
+  title = {Evaluating {Mamba}-Based Models for Single-Image License Plate Super-Resolution},
+  author = {Eduardo A. F. {Machoski} and Leonardo {Carpwiski} and Valfride {Nascimento} and Rayson {Laroca} and David {Menotti}},
+  year = {2027},
+  month = {Feb},
+  booktitle = {International Conference on Computer Vision Theory and Applications (VISAPP)},
+  volume = {},
+  number = {},
+  pages = {1-12},
+  doi = {},
+  isbn = {},
+  issn = {}
+}
