@@ -1,0 +1,13 @@
+@inproceedings{moraes2027knowledge,
+  title = {Knowledge Distillation for Efficient License Plate Recognition: A Comprehensive Evaluation},
+  author = \{Iris M. \{Moraes\} and Miqu\'{e}ias \{Nadaluti\} and David \{Menotti\} and Rayson \{Laroca\} and Lucas F. \{Oliveira\}\},
+  year = {2027},
+  month = {Feb},
+  booktitle = {International Conference on Computer Vision Theory and Applications (VISAPP)},
+  volume = {},
+  number = {},
+  pages = {1-8},
+  doi = {},
+  isbn = {},
+  issn = {},
+}
